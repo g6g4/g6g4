@@ -1,0 +1,17 @@
+<svg width="360" height="90" viewBox="0 0 360 90" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#ff2a2a" />
+      <stop offset="16%" stop-color="#ff8a00" />
+      <stop offset="33%" stop-color="#ffe600" />
+      <stop offset="50%" stop-color="#00e676" />
+      <stop offset="66%" stop-color="#00b0ff" />
+      <stop offset="83%" stop-color="#d500f9" />
+      <stop offset="100%" stop-color="#ff2a2a" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="0 0" dur="3s" repeatCount="indefinite" />
+    </linearGradient>
+  </defs>
+  <text x="50%" y="60" dominant-baseline="middle" text-anchor="middle"
+        font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="52" font-weight="800" fill="url(#rainbow)">(◣_◢)</text>
+</svg>
